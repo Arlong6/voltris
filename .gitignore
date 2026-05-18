@@ -1,0 +1,11 @@
+# Godot generated cache + build artifacts
+src/.godot/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
